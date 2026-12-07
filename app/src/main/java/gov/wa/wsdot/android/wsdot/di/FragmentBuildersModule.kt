@@ -56,6 +56,7 @@ import gov.wa.wsdot.android.wsdot.ui.tollrates.TollRatesListFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tollsigns.I405TollSignsFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tollsigns.SR167TollSignsFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tollsigns.TollTripFragment
+import gov.wa.wsdot.android.wsdot.ui.tollrates.tolltable.SR167ExpresswayTollTableFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tolltable.SR16TollTableFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tolltable.SR509TollTableFragment
 import gov.wa.wsdot.android.wsdot.ui.tollrates.tolltable.SR520TollTableFragment
@@ -204,6 +205,9 @@ abstract class FragmentBuildersModule {
 
     @ContributesAndroidInjector
     abstract fun contributeSR167TollSignsFragment(): SR167TollSignsFragment
+
+    @ContributesAndroidInjector
+    abstract fun contributeSR167ExpresswayTollTableFragment(): SR167ExpresswayTollTableFragment
 
     @ContributesAndroidInjector
     abstract fun contributeTwitterFragment(): TwitterFragment

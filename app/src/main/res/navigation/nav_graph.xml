@@ -209,6 +209,9 @@
             android:id="@+id/action_TollRatesListFragment_to_SR167TollTableFragment"
             app:destination="@id/SR167TollTableFragment" />
         <action
+            android:id="@+id/action_TollRatesListFragment_to_SR167ExpresswayTollTableFragment"
+            app:destination="@id/SR167ExpresswayTollTableFragment" />
+        <action
             android:id="@+id/action_TollRatesListFragment_to_SR509TollTableFragment"
             app:destination="@id/SR509TollTableFragment" />
         <action
@@ -233,6 +236,11 @@
         android:id="@+id/SR167TollTableFragment"
         android:name="gov.wa.wsdot.android.wsdot.ui.tollrates.tollsigns.SR167TollSignsFragment"
         android:label="SR 167" />
+
+    <fragment
+        android:id="@+id/SR167ExpresswayTollTableFragment"
+        android:name="gov.wa.wsdot.android.wsdot.ui.tollrates.tolltable.SR167ExpresswayTollTableFragment"
+        android:label="SR 167 Expressway" />
 
     <fragment
         android:id="@+id/SR509TollTableFragment"
