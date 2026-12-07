@@ -20,8 +20,8 @@ android {
         minSdkVersion 24
         //noinspection EditedTargetSdkVersion
         targetSdkVersion 37
-        versionCode 24064101
-        versionName "6.41.1"
+        versionCode 24064200
+        versionName "6.42.0"
         vectorDrawables.useSupportLibrary = true
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         javaCompileOptions {
