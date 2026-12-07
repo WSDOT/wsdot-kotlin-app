@@ -22,6 +22,7 @@ class TollRatesListFragment: Fragment(), Injectable {
             TollRateListItem(R.drawable.ic_list_sr16, "SR 16 Tacoma Narrows Bridge"),
             TollRateListItem(R.drawable.ic_list_sr99, "SR 99 Tunnel"),
             TollRateListItem(R.drawable.ic_list_sr167, "SR 167 Express Toll Lanes"),
+            TollRateListItem(R.drawable.ic_list_sr167, "SR 167 Expressway - between I-5 and SR 509"),
             TollRateListItem(R.drawable.ic_list_sr509, "SR 509 Expressway"),
             TollRateListItem(R.drawable.ic_list_sr520, "SR 520 Bridge"),
             TollRateListItem(R.drawable.ic_list_i405, "I-405 Express Toll Lanes"),
@@ -48,6 +49,9 @@ class TollRatesListFragment: Fragment(), Injectable {
                 }
                 "SR 167 Express Toll Lanes" -> {
                     findNavController().navigate(R.id.action_TollRatesListFragment_to_SR167TollTableFragment)
+                }
+                "SR 167 Expressway - between I-5 and SR 509" -> {
+                    findNavController().navigate(R.id.action_TollRatesListFragment_to_SR167ExpresswayTollTableFragment)
                 }
                 "SR 509 Expressway" -> {
                     findNavController().navigate(R.id.action_TollRatesListFragment_to_SR509TollTableFragment)
